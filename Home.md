@@ -28,6 +28,6 @@ classpath "com.github.ImportProgram:MixinGradle:0.6-SNAPSHOT"
 5. Now you have proper refmap generation for MixinGradle 0.6 with ForgeGradle 2.1 and Gradle 6.8.3+
 
 ## Todo
-- Fix debugging, it's a mess
-- Fix setting the mixin processor location, it will just overwrite it during compileTask most likely
+- ~~Fix debugging, it's a mess~~
+- ~Fix setting the mixin processor location, it will just overwrite it during compileTask most likely~
 - Maybe not require the user to put the mixin jar file in the root directory? (ideas welcome for a fix)
